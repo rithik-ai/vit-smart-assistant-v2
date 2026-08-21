@@ -1,0 +1,22 @@
+{
+  "short_name": "VIT Assistant",
+  "name": "VIT Vellore Smart Assistant",
+  "description": "Campus AI Chatbot for VIT Vellore Students",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0B0F19",
+  "theme_color": "#3B82F6",
+  "display": "standalone",
+  "orientation": "portrait"
+}

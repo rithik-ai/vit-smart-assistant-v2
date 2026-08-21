@@ -1,0 +1,158 @@
+
+> vit-smart-assistant@0.1.0 dev
+> next dev --hostname 0.0.0.0
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://0.0.0.0:3000
+- Environments: .env.local
+✓ Ready in 124ms
+
+⚠ Found a change in next.config.mjs. Restarting the server to apply the changes...
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://0.0.0.0:3000
+- Environments: .env.local
+✓ Ready in 114ms
+
+Incoming raw messages from client: [
+  {
+    "role": "user",
+    "content": "what are the details for womens hostel c block?"
+  }
+]
+Pre-retrieved database context: FOUND
+Combined alternating messages sent to Groq: [
+  {
+    "role": "user",
+    "content": "\n[Factual Hostel Details]:\n- Block: C Block (Womens)\n  Gender: Womens\n  Room Types: 2 Bed, 3 Bed, 4 Bed, 6 Bed\n  AC Available: No\n  AC Annual Fee: N/A\n  Non-AC Annual Fee: ₹68000\n  Mess Fees (Special/Veg/Non-Veg): Special: ₹75000, Veg: ₹58000, Non-Veg: ₹65000\n\n[Factual Hostel Administration Contact Details]:\n- Block Code: LH C\n  Block Name: LH C Block\n  Gender Category: Womens\n  Landline Phone Number: 0416 220 2703\n  Block Email Address: lh@vit.ac.in\n\n[Factual Hostel Administration Officers Directory]:\n- Role/Title: Director, Men's Hostel\n  Officer Name: Dr. M. Shiva Shankar\n  Hostel Division: Mens\n  Email: director.mh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2520\n- Role/Title: Chief Warden, Men's Hostel\n  Officer Name: Dr. R. Mohanasundaram\n  Hostel Division: Mens\n  Email: cw.mh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2521\n- Role/Title: Associate Chief Warden, Men's Hostel\n  Officer Name: Dr. S. Sivakumar\n  Hostel Division: Mens\n  Email: acw.mh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2522\n- Role/Title: Associate Chief Warden, Men's Hostel\n  Officer Name: Dr. A. Sathiavelu\n  Hostel Division: Mens\n  Email: acw1.mh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2522\n- Role/Title: Warden (Discipline)\n  Officer Name: Dr. S. Dinesh Kumar\n  Hostel Division: Mens\n  Email: warden.discipline@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2528\n- Role/Title: Warden (Attendance)\n  Officer Name: Dr. Senthilnathan P\n  Hostel Division: Mens\n  Email: warden.attendance@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2528\n- Role/Title: Administrative Officer - Men's Hostel\n  Officer Name: Mr. Kumaravel P\n  Hostel Division: Mens\n  Email: ao.mh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2523\n- Role/Title: Manager, Men's Hostel\n  Officer Name: Mr. K. Ravichandran\n  Hostel Division: Mens\n  Email: manager.mh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2523\n- Role/Title: Assistant Manager - 2 Men's Hostel\n  Officer Name: Mr. Chidambaram N\n  Hostel Division: Mens\n  Email: asstmanager2.mh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2525\n- Role/Title: Men's Hostel Office Staff\n  Officer Name: Mr. R. Senthil Kumar, Mr. S. Ramalingam, Mr. Venkatesan S, Mr. K.R. Shankar Ganesh, Mr. Samuvel A\n  Hostel Division: Mens\n  Email: N/A\n  Phone/Landline/Mobile: 0416 - 220 2525 / 2526\n- Role/Title: Men's Hostel Office\n  Officer Name: Senior Supervisor's (24 hours X 7 days)\n  Hostel Division: Mens\n  Email: N/A\n  Phone/Landline/Mobile: 0416 - 220 2524\n- Role/Title: Men's Hostel Office - Security Guard\n  Officer Name: Security Guard (24 hours X 7 days)\n  Hostel Division: Mens\n  Email: N/A\n  Phone/Landline/Mobile: 0416 - 220 2527\n- Role/Title: Director, Ladies Hostels\n  Officer Name: Dr. P. Deepa Sankar\n  Hostel Division: Womens\n  Email: director.lh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2712\n- Role/Title: Chief Warden, Ladies Hostels\n  Officer Name: Dr. G. S. Nirmala\n  Hostel Division: Womens\n  Email: cw.lh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2713\n- Role/Title: Associate Chief Warden\n  Officer Name: Dr. S. Mythili\n  Hostel Division: Womens\n  Email: acw.lh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2895\n- Role/Title: Section Supervisor\n  Officer Name: Ms. G. Subbulakshmi\n  Hostel Division: Womens\n  Email: lh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2710 / 2711\n- Role/Title: Transport Supervisor\n  Officer Name: Ms. R. Padma (Residential Block Supervisor)\n  Hostel Division: Womens\n  Email: padma.r@vit.ac.in\n  Phone/Landline/Mobile: 9488839864\n\n[Factual Campus Shops & Food Outlets]:\n- Outlet Name: KC Food Court (KC Foods)\n  Category: Food Court\n  Location: Near Silver Jubilee Tower (SJT)\n  Operating Hours: 09:00 AM - 11:30 PM\n  Specialties/Items Sold: Multi-cuisine food outlets, juices, milkshakes, quick snacks, veg & non-veg options\n- Outlet Name: DC Food Court (DC)\n  Category: Food Court\n  Location: Near Technology Tower (TT)\n  Operating Hours: 07:00 AM - 11:00 PM\n  Specialties/Items Sold: South Indian breakfast, North Indian meals, Chinese fast food, pocket-friendly student choices\n- Outlet Name: Main Food Court (FC)\n  Category: Food Court\n  Location: Near Mens Hostel Q Block\n  Operating Hours: 07:30 AM - 11:30 PM\n  Specialties/Items Sold: Domino's Pizza, Subway, multi-cuisine dinner stalls, dessert counters\n- Outlet Name: SJT Food Court\n  Category: Food Court\n  Location: Silver Jubilee Tower (SJT) Basement / Ground Floor\n  Operating Hours: 08:30 AM - 06:00 PM\n  Specialties/Items Sold: Quick lunch meals, sandwiches, samosas, tea, coffee, fresh fruit juices\n- Outlet Name: Enzo Cafe\n  Category: Cafe\n  Location: Near Men's Hostel blocks\n  Operating Hours: 09:00 AM - 11:00 PM\n  Specialties/Items Sold: Premium milkshakes, Oreo shakes, Belgian waffles, burgers, fries, quick bites\n- Outlet Name: Nescafe Outlets\n  Category: Cafe\n  Location: All over campus (SJT, TT, MB, Mens & Ladies Hostels)\n  Operating Hours: 08:00 AM - 10:30 PM\n  Specialties/Items Sold: Hot and cold coffee, iced tea, Maggi noodles, instant snacks, cookies\n- Outlet Name: All Mart Supermarket\n  Category: Supermarket\n  Location: Near Ladies Hostel and Outside VIT Main Gate\n  Operating Hours: 08:00 AM - 10:30 PM\n  Specialties/Items Sold: Groceries, chips, soft drinks, personal care products, stationery, bed sheets, pillows, basic household goods\n- Outlet Name: Hostel Tuck Shops\n  Category: Hostel Shop\n  Location: Inside every Men's Hostel (MH A-T) and Ladies' Hostel (LH A-J) block\n  Operating Hours: 04:00 PM - 12:00 AM\n  Specialties/Items Sold: Late-night snacks, soft drinks, Maggi, biscuits, water, essential stationery\n- Outlet Name: Domino's Pizza\n  Category: Quick Bites\n  Location: Near Silver Jubilee Tower (SJT)\n  Operating Hours: 11:00 AM - 11:00 PM\n  Specialties/Items Sold: Pizzas, garlic bread, pasta, desserts\n- Outlet Name: Subway\n  Category: Quick Bites\n  Location: Near Men's Hostel blocks\n  Operating Hours: 10:00 AM - 11:00 PM\n  Specialties/Items Sold: Fresh sandwiches, salads, cookies, customized sub choices\n- Outlet Name: SJT Stationery & Xerox\n  Category: Supermarket\n  Location: SJT Ground Floor\n  Operating Hours: 08:30 AM - 07:00 PM\n  Specialties/Items Sold: Photocopying, printing, records, assignments, textbooks, custom engineering design kits, general stationery\n- Outlet Name: Laundromat Services\n  Category: Supermarket\n  Location: Near major hostel blocks (MH Q, LH area)\n  Operating Hours: 09:00 AM - 08:00 PM\n  Specialties/Items Sold: Washing, drying, ironing services for hostel students\n\n\n[Instructions]: Answer the user's question directly, clearly, and conversationally based ONLY on the factual details provided above. Do not mention that this context was \"injected\" or refer to the database formatting, just reply conversationally with the facts. Include specific designations, email, and exact cabin numbers (such as TT 302, SMV 104) clearly in your reply.\n\nUser Question: what are the details for womens hostel c block?"
+  }
+]
+ POST /api/chat 200 in 3.2s (next.js: 130ms, application-code: 3.1s)
+ GET / 200 in 122ms (next.js: 69ms, application-code: 53ms)
+ GET /api/history 200 in 840ms (next.js: 37ms, application-code: 803ms)
+ GET / 200 in 33ms (next.js: 5ms, application-code: 28ms)
+ GET /api/history 200 in 461ms (next.js: 1617µs, application-code: 460ms)
+Supabase chat insertion failed (likely due to RLS). Falling back to mock ID. new row violates row-level security policy for table "chats"
+ POST /api/history 200 in 1110ms (next.js: 3ms, application-code: 1107ms)
+Incoming raw messages from client: [
+  {
+    "id": "user-1779242365315",
+    "role": "user",
+    "content": "hu"
+  }
+]
+Pre-retrieved database context: NONE
+Combined alternating messages sent to Groq: [
+  {
+    "role": "user",
+    "content": "hu"
+  }
+]
+ GET /api/history 200 in 321ms (next.js: 3ms, application-code: 318ms)
+ POST /api/chat 200 in 1341ms (next.js: 4ms, application-code: 1337ms)
+Supabase message insertion failed: new row violates row-level security policy for table "messages"
+ POST /api/history 200 in 327ms (next.js: 4ms, application-code: 323ms)
+ GET / 200 in 34ms (next.js: 4ms, application-code: 30ms)
+ GET / 200 in 10ms (next.js: 2ms, application-code: 8ms)
+ GET /api/history 200 in 1031ms (next.js: 1792µs, application-code: 1029ms)
+ GET /api/history 200 in 332ms (next.js: 2ms, application-code: 329ms)
+ GET / 200 in 21ms (next.js: 3ms, application-code: 18ms)
+ GET /api/history 200 in 337ms (next.js: 3ms, application-code: 335ms)
+ GET /api/history 200 in 335ms (next.js: 3ms, application-code: 332ms)
+ GET / 200 in 38ms (next.js: 4ms, application-code: 35ms)
+ GET /api/history 200 in 543ms (next.js: 3ms, application-code: 540ms)
+Supabase chat insertion failed (likely due to RLS). Falling back to mock ID. new row violates row-level security policy for table "chats"
+ POST /api/history 200 in 388ms (next.js: 3ms, application-code: 385ms)
+Incoming raw messages from client: [
+  {
+    "id": "user-1779242848091",
+    "role": "user",
+    "content": "Hi"
+  }
+]
+Pre-retrieved database context: NONE
+Combined alternating messages sent to Groq: [
+  {
+    "role": "user",
+    "content": "Hi"
+  }
+]
+ GET /api/history 200 in 528ms (next.js: 3ms, application-code: 526ms)
+ POST /api/chat 200 in 1011ms (next.js: 3ms, application-code: 1008ms)
+Supabase message insertion failed: new row violates row-level security policy for table "messages"
+ POST /api/history 200 in 378ms (next.js: 3ms, application-code: 375ms)
+Incoming raw messages from client: [
+  {
+    "id": "user-1779242848091",
+    "role": "user",
+    "content": "Hi"
+  },
+  {
+    "id": "assistant-1779242848091",
+    "role": "assistant",
+    "content": "Hello. Welcome to VIT Vellore. I'm here to assist you with any information or queries you may have regarding the university, its faculty members, hostel details, important dates, course fees, or buildings on campus. Please feel free to ask, and I'll do my best to provide you with precise and helpful information. How can I assist you today?"
+  },
+  {
+    "id": "user-1779242862108",
+    "role": "user",
+    "content": "MH P block"
+  }
+]
+Pre-retrieved database context: FOUND
+Combined alternating messages sent to Groq: [
+  {
+    "role": "user",
+    "content": "Hi"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello. Welcome to VIT Vellore. I'm here to assist you with any information or queries you may have regarding the university, its faculty members, hostel details, important dates, course fees, or buildings on campus. Please feel free to ask, and I'll do my best to provide you with precise and helpful information. How can I assist you today?"
+  },
+  {
+    "role": "user",
+    "content": "\n[Factual Hostel Details]:\n- Block: P Block (Mens)\n  Gender: Mens\n  Room Types: 1 Bed, 2 Bed, 3 Bed, 4 Bed\n  AC Available: Yes\n  AC Annual Fee: ₹125000\n  Non-AC Annual Fee: ₹90000\n  Mess Fees (Special/Veg/Non-Veg): Special: ₹75000, Veg: ₹58000, Non-Veg: ₹65000\n\n[Factual Hostel Administration Contact Details]:\n- Block Code: MH A\n  Block Name: ALBERT EINSTEIN\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2531\n  Block Email Address: mhablock@vit.ac.in\n- Block Code: MH B\n  Block Name: SWAMI VIVEKANANDA\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2532\n  Block Email Address: mhbblock@vit.ac.in\n- Block Code: MH B ANNEX\n  Block Name: SWAMI VIVEKANANDA - B ANNEX\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2533\n  Block Email Address: mhbannex@vit.ac.in\n- Block Code: MH C\n  Block Name: RABINDRANATH TAGORE\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2534\n  Block Email Address: mhcblock@vit.ac.in\n- Block Code: MH D\n  Block Name: NELSON MANDELA\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2535\n  Block Email Address: mhdblock@vit.ac.in\n- Block Code: MH D ANNEX\n  Block Name: NELSON MANDELA - D ANNEX\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2536\n  Block Email Address: mhdannex@vit.ac.in\n- Block Code: MH E\n  Block Name: SIR C.V.RAMAN\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2537\n  Block Email Address: mheblock@vit.ac.in\n- Block Code: MH F\n  Block Name: RAMANUJAM\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2538\n  Block Email Address: mhfblock@vit.ac.in\n- Block Code: MH G\n  Block Name: SOCRATES\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2539\n  Block Email Address: mhgblock@vit.ac.in\n- Block Code: MH H\n  Block Name: JOHN F KENNEDY\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2540\n  Block Email Address: mhhblock@vit.ac.in\n- Block Code: MH J\n  Block Name: JOHN F KENNEDY\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2541\n  Block Email Address: mhjblock@vit.ac.in\n- Block Code: MH K\n  Block Name: Dr. SARVEPALLI RADHAKRISHNAN\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2542\n  Block Email Address: mhkblock@vit.ac.in\n- Block Code: MH L\n  Block Name: NETAJI SUBHAS CHANDRA BOSE\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2543\n  Block Email Address: mhlblock@vit.ac.in\n- Block Code: MH M\n  Block Name: QUAID-E-MILLAT MUHAMMED ISMAIL\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2544\n  Block Email Address: mhmblock@vit.ac.in\n- Block Code: MH M ANNEX\n  Block Name: QUAID-E-MILLAT MUHAMMED ISMAIL - M ANNEX\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2545\n  Block Email Address: mhmannexblock@vit.ac.in\n- Block Code: MH N\n  Block Name: CHARLES DARWIN\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2546\n  Block Email Address: mhnblock@vit.ac.in\n- Block Code: MH N ANNEX\n  Block Name: CHARLES DARWIN - N ANNEX\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2564\n  Block Email Address: mhannexblock@vit.ac.in\n- Block Code: MH P\n  Block Name: SARDAR PATEL\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2547\n  Block Email Address: mhpblock@vit.ac.in\n- Block Code: MH Q\n  Block Name: VAJPAYEE BLOCK\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2548\n  Block Email Address: mhqblock@vit.ac.in\n- Block Code: MH R\n  Block Name: MUTHAMIZH ARIGNAR KALAIGNAR M.KARUNANIDHI\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2549\n  Block Email Address: mhrblock@vit.ac.in\n- Block Code: MH S\n  Block Name: ABDUL KALAM BLOCK\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2550\n  Block Email Address: mhsblock@vit.ac.in\n- Block Code: MH T\n  Block Name: JAGADISH CHANDRA BOSE BLOCK\n  Gender Category: Mens\n  Landline Phone Number: 0416 220 2551\n  Block Email Address: mhtblock@vit.ac.in\n\n[Factual Hostel Administration Officers Directory]:\n- Role/Title: Warden (Discipline)\n  Officer Name: Dr. S. Dinesh Kumar\n  Hostel Division: Mens\n  Email: warden.discipline@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2528\n- Role/Title: Warden (Attendance)\n  Officer Name: Dr. Senthilnathan P\n  Hostel Division: Mens\n  Email: warden.attendance@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2528\n- Role/Title: Administrative Officer - Men's Hostel\n  Officer Name: Mr. Kumaravel P\n  Hostel Division: Mens\n  Email: ao.mh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2523\n- Role/Title: Men's Hostel Office\n  Officer Name: Senior Supervisor's (24 hours X 7 days)\n  Hostel Division: Mens\n  Email: N/A\n  Phone/Landline/Mobile: 0416 - 220 2524\n- Role/Title: Director, Ladies Hostels\n  Officer Name: Dr. P. Deepa Sankar\n  Hostel Division: Womens\n  Email: director.lh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2712\n- Role/Title: Section Supervisor\n  Officer Name: Ms. G. Subbulakshmi\n  Hostel Division: Womens\n  Email: lh@vit.ac.in\n  Phone/Landline/Mobile: 0416 - 220 2710 / 2711\n- Role/Title: Transport Supervisor\n  Officer Name: Ms. R. Padma (Residential Block Supervisor)\n  Hostel Division: Womens\n  Email: padma.r@vit.ac.in\n  Phone/Landline/Mobile: 9488839864\n\n\n[Instructions]: Answer the user's question directly, clearly, and conversationally based ONLY on the factual details provided above. Do not mention that this context was \"injected\" or refer to the database formatting, just reply conversationally with the facts. Include specific designations, email, and exact cabin numbers (such as TT 302, SMV 104) clearly in your reply.\n\nUser Question: MH P block"
+  }
+]
+ POST /api/chat 200 in 3.0s (next.js: 4ms, application-code: 3.0s)
+Supabase message insertion failed: new row violates row-level security policy for table "messages"
+ POST /api/history 200 in 434ms (next.js: 3ms, application-code: 431ms)
+ GET / 200 in 38ms (next.js: 4ms, application-code: 34ms)
+ GET /api/history 200 in 575ms (next.js: 2ms, application-code: 572ms)
+Supabase chat insertion failed (likely due to RLS). Falling back to mock ID. new row violates row-level security policy for table "chats"
+ POST /api/history 200 in 606ms (next.js: 3ms, application-code: 603ms)
+Incoming raw messages from client: [
+  {
+    "id": "user-1779242901063",
+    "role": "user",
+    "content": "hi"
+  }
+]
+Pre-retrieved database context: NONE
+Combined alternating messages sent to Groq: [
+  {
+    "role": "user",
+    "content": "hi"
+  }
+]
+ GET /api/history 200 in 529ms (next.js: 4ms, application-code: 526ms)
+ POST /api/chat 200 in 1206ms (next.js: 3ms, application-code: 1203ms)
+Supabase message insertion failed: new row violates row-level security policy for table "messages"
+ POST /api/history 200 in 423ms (next.js: 3ms, application-code: 420ms)
+  Reload env: .env.local
+ GET / 200 in 127ms (next.js: 103ms, application-code: 23ms)
+ GET / 200 in 62ms (next.js: 6ms, application-code: 56ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (src/lib/supabase.js:6:37)
+    at module evaluation (src/app/api/history/route.js:2:1)
+    at Object.<anonymous> (.next/dev/server/app/api/history/route.js:9:3)
+  4 | const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY; // The user provi...
+  5 |
+> 6 | export const supabase = createClient(supabaseUrl, supabaseAnonKey);
+    |                                     ^
+  7 | {
+  page: '/api/history'
+}
+ GET /api/history 500 in 233ms (next.js: 179ms, application-code: 54ms)
+[browser] Error fetching chats history: SyntaxError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+SyntaxError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON (file:///Users/rithikts/Desktop/vit smart assistant/.next/dev/static/chunks/_07-ngtg._.js:51:21)
